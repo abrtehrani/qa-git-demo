@@ -1,0 +1,4 @@
+Test Case: Login Flow
+- Open login page
+- Enter valid credentials
+- Verify dashboard loads
